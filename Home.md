@@ -1,4 +1,4 @@
-Proyecto Hélice
+Hélice Casera Con Motor Eléctrico
 
 * Amalfi Martínez Diaz
 * Valeryn chica arenas
