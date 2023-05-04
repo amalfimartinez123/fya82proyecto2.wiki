@@ -1,7 +1,7 @@
 Hélice Casera Con Motor Eléctrico
 
-* Amalfi Martínez Diaz
-* Valeryn Chica Arenas
+* Amalfi Martínez Diaz : Jefe de plataforma
+* Valeryn Chica Arenas : Documentadora
  
 colegio: I.E Fe y Alegría Aures
 
