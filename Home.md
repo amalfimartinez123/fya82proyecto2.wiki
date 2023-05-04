@@ -1,7 +1,7 @@
 Hélice Casera Con Motor Eléctrico
 
 * Amalfi Martínez Diaz
-* Valeryn chica arenas
+* Valeryn Chica Arenas
  
 colegio: I.E Fe y Alegría Aures
 
